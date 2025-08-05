@@ -28,7 +28,6 @@ class LinkedInAuth:
             headless: Whether to run browser in headless mode
         """
         self.headless = headless
-        self.driver: Optional[webdriver.Chrome] = None
         self.is_logged_in: bool = False
         self.driver = self._setup_driver()
 
